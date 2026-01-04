@@ -1,0 +1,105 @@
+{
+  "created_date": "2026-01-04",
+  "deck_title": "Aumveda — Corporate Wellness Partnership",
+  "target_audience": "CEOs, CHROs",
+  "total_slides": 20,
+  
+  "executive_summary": [
+    "India has the highest burnout rate globally (59% by McKinsey 2023; 58% by BCG 2024), driving measurable productivity loss and healthcare cost escalation.",
+    "Evidence-based nervous system reset programs (breathwork, sound healing, CBT, hypnosis) show 20-62% stress reduction and 11:1 ROI (Aetna model) through reduced healthcare claims, absenteeism, and turnover.",
+    "Aumveda's two-phase model (Unwind & Rewind) delivers measurable baseline-to-post outcomes via validated instruments (PSS, PSQI, eNPS, DASS-21), with conservative ROI of $2–3:1 and optimistic $4–5:1 per employee annually."
+  ],
+
+  "stats": [
+    {
+      "id": "stat_01",
+      "number": "59%",
+      "explanation": "India burnout prevalence (highest globally)",
+      "source": "McKinsey Health Institute Survey",
+      "year": 2023,
+      "url": "https://www.allindiansmatter.in/workplace-burnout-has-reached-epidemic-levels/",
+      "geography": "India"
+    },
+    {
+      "id": "stat_02",
+      "number": "58%",
+      "explanation": "India workforce burnout rate (alternative measure)",
+      "source": "Boston Consulting Group (BCG) — Four Keys to Boosting Inclusion and Beating Burnout",
+      "year": 2024,
+      "url": "https://www.hrkatha.com/features/research/indian-employees-face-highest-burnout-rates/",
+      "geography": "India"
+    },
+    {
+      "id": "stat_03",
+      "number": "62%",
+      "explanation": "Indian employees report highest workplace exhaustion globally",
+      "source": "McKinsey Health Institute",
+      "year": 2023,
+      "url": "https://www.allindiansmatter.in/workplace-burnout-has-reached-epidemic-levels/",
+      "geography": "India"
+    },
+    {
+      "id": "stat_04",
+      "number": "72%",
+      "explanation": "India IT sector employees exceed legal 48-hour work week",
+      "source": "Blind Anonymous Survey",
+      "year": 2025,
+      "url": "https://www.linkedin.com/posts/ethrworld_burnout-industryupdate-industrynews-activity-7313135776504942592-gPxh",
+      "geography": "India / IT Sector"
+    },
+    {
+      "id": "stat_05",
+      "number": "$8.8 trillion",
+      "explanation": "Annual global productivity loss from disengaged employees",
+      "source": "Gallup / Global Workforce Report",
+      "year": 2024,
+      "url": "https://cake.com/blog/workplace-statistics/",
+      "geography": "Global"
+    },
+    {
+      "id": "stat_06",
+      "number": "18–20%",
+      "explanation": "Productivity decrease in teams with high burnout",
+      "source": "Workplace Wellbeing Research",
+      "year": 2024,
+      "url": "https://meditopia.com/en/forwork/articles/employee-burnout-statistics",
+      "geography": "Global"
+    },
+    {
+      "id": "stat_07",
+      "number": "$575 billion",
+      "explanation": "Annual US healthcare cost from poor employee health (lost productivity)",
+      "source": "IBI / US Labor Statistics",
+      "year": 2020,
+      "url": "https://myhours.com/articles/productivity-statistics-2025",
+      "geography": "USA"
+    },
+    {
+      "id": "stat_08",
+      "number": "28%",
+      "explanation": "Reduction in sick leave for companies with wellness programs",
+      "source": "Centers for Disease Control and Prevention (CDC)",
+      "year": 2024,
+      "url": "https://socialtargeter.com/blogs/case-studies-on-corporate-wellness-programs-roi-and-employee-satisfaction",
+      "geography": "USA"
+    },
+    {
+      "id": "stat_09",
+      "number": "87%",
+      "explanation": "Global workers choose employers based on wellness offerings",
+      "source": "Workplace Wellness Industry Report",
+      "year": 2024,
+      "url": "https://www.infeedo.ai/blog/corporate-wellness-programs-worth-every-penny-2025",
+      "geography": "Global"
+    },
+    {
+      "id": "stat_10",
+      "number": "76%",
+      "explanation": "CHROs expanding mental health support in 2025",
+      "source": "PwC Pulse Survey",
+      "year": 2024,
+      "url": "https://digitaldefynd.com/IQ/fascinating-facts-and-statistics-about-chros/",
+      "geography": "Global"
+    }
+  ]
+}
